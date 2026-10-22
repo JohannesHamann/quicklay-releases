@@ -1,7 +1,6 @@
 # Quicklay Releases
 
 Dieses Repository enthält **nur die veröffentlichten Windows-Releases** von Quicklay (Installer/EXE + Release Notes).  
-Sourcecode und Entwicklung liegen im Hauptrepository.
 
 ## Download
 
